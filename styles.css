@@ -911,3 +911,4 @@ a{ color: inherit; -webkit-tap-highlight-color: transparent; }
 }
 .btn:hover{ color:#111; }
 .hero-title{ font-size: clamp(40px, 5.2vw, 72px); line-height: 1.02; }
+@media (min-width: 981px){ .card-pair.card-trio{ grid-template-columns: repeat(3, minmax(0, 1fr)); } }
