@@ -1,28 +1,28 @@
 :root{
-  --bg: #f6f1ea;            /* cream paper */
-  --bg-deep: #efe8dd;       /* a shade down, for panels */
-  --text: #171b2c;          /* ink, pulled toward the banner navy */
-  --muted: #5b5f70;
+  --bg: #FBF7F2;            /* cream paper */
+  --bg-deep: #F3ECE3;       /* a shade down, for panels */
+  --text: #111111;          /* ink, pulled toward the banner navy */
+  --muted: #5E5A55;
 
   /* Dark canvas for the VirWave feature, Thinking, and closing sections */
-  --ink: #131C38;
-  --ink-soft: #1E2A52;
-  --on-ink: #f6f1ea;
-  --on-ink-muted: rgba(246,241,234,.68);
+  --ink: #111111;
+  --ink-soft: #222222;
+  --on-ink: #FBF7F2;
+  --on-ink-muted: rgba(251,247,242,.70);
 
-  --line: rgba(19,28,56,.13);
-  --line-strong: rgba(19,28,56,.24);
-  --shadow: 0 18px 44px rgba(19,28,56,.10);
+  --line: rgba(17,17,17,.13);
+  --line-strong: rgba(17,17,17,.24);
+  --shadow: 0 18px 44px rgba(17,17,17,.10);
 
-  --accent: #3B4E8C;        /* banner slate blue */
+  --accent: #FF2E88;        /* banner slate blue */
   --focus: color-mix(in srgb, var(--accent) 60%, transparent);
 
   /* K-drama corner borrows the log page's own palette */
   --plum: #4a2b52;
   --rose: #f2d9e2;
 
-  --serif: "Fraunces", "Iowan Old Style", Georgia, serif;
-  --sans: "Instrument Sans", system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif;
+  --serif: "Bricolage Grotesque", system-ui, sans-serif;
+  --sans: "Inter", system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif;
   --hand: "Caveat", cursive;
 
   --radius: 20px;
@@ -33,13 +33,13 @@
   /* Seven emotional wavelengths — pulled directly from Kate's    */
   /* LinkedIn banner gradient. Periwinkle slate → midnight navy.  */
   /* ------------------------------------------------------------ */
-  --wave-1: #9198B8;
-  --wave-2: #7E88B0;
-  --wave-3: #6A76A8;
-  --wave-4: #5664A0;
-  --wave-5: #425090;
-  --wave-6: #2E3C78;
-  --wave-7: #1E2A52;
+  --wave-1: #FF2E88;
+  --wave-2: #FF2E88;
+  --wave-3: #0B5FA5;
+  --wave-4: #D2601A;
+  --wave-5: #1F7A4D;
+  --wave-6: #D2601A;
+  --wave-7: #D2601A;
 }
 
 *{ box-sizing: border-box; }
@@ -314,7 +314,7 @@ a{ color: inherit; -webkit-tap-highlight-color: transparent; }
   aspect-ratio: 4 / 5;
   border-radius: 999px 999px var(--radius) var(--radius);
   overflow: hidden;
-  background: linear-gradient(180deg, #c9cee4 0%, #e3dfe6 100%);
+  background: linear-gradient(180deg, #FFD0E4 0%, #FBE3D3 100%);
 }
 .arch img{
   width: 100%;
@@ -882,3 +882,32 @@ a{ color: inherit; -webkit-tap-highlight-color: transparent; }
   .wave svg{ animation: none; }
   .btn, .card, .polaroid{ transition: none; }
 }
+
+
+/* ------------------------------------------------------------ */
+/* Look E (Dec 2026): hot pink, black, ocean blue, tree green,  */
+/* burnt orange. Bricolage Grotesque ExtraBold headlines.       */
+/* ------------------------------------------------------------ */
+:root{ --pink:#FF2E88; --blue:#0B5FA5; --green:#1F7A4D; --orange:#D2601A; }
+.brand, .hero-title, .section-title, .logos-title, .thinking-title, .contact-title,
+.feature-copy h3, .closing-statement, h1, h2, h3{
+  font-family: var(--serif); font-weight: 800; letter-spacing: -0.03em;
+}
+.hero-title em, .closing-statement em{
+  font-family: var(--serif); font-style: normal; font-weight: 800;
+  background: var(--pink); color: #111; padding: 0 .12em;
+  box-decoration-break: clone; -webkit-box-decoration-break: clone;
+}
+.feature-copy em{ font-style: normal; font-weight: 800; color: var(--pink); }
+.site-header{ border-top: 0; }
+.site-header::before{
+  content:""; display:block; height:8px;
+  background: linear-gradient(90deg, var(--pink) 0 25%, var(--blue) 25% 50%, var(--green) 50% 75%, var(--orange) 75% 100%);
+}
+.wave{ display:none !important; }
+.closing::before{
+  content:""; display:block; height:8px;
+  background: linear-gradient(90deg, var(--pink) 0 25%, var(--blue) 25% 50%, var(--green) 50% 75%, var(--orange) 75% 100%);
+}
+.btn:hover{ color:#111; }
+.hero-title{ font-size: clamp(40px, 5.2vw, 72px); line-height: 1.02; }
