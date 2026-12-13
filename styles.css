@@ -958,3 +958,4 @@ a.book-flat:hover{ transform:translateX(-18px) rotate(-1.5deg) translateY(-6px);
 @media (max-width: 640px){ .pin{ width:calc(50% - 18px); } .pin-pic{ height:150px; } .pinboard{ gap:24px 18px; padding:36px 14px; } }
 @media (min-width: 641px){ .pin{ width:190px; } .pin-pic{ height:180px; } .pinboard{ gap:28px 24px; } }
 @media (max-width: 640px){ .pin-pic span{ font-size:19px; } .pin-cap{ font-size:20px; } }
+@media (min-width: 641px){ .pin-pic span{ font-size:23px; } }
