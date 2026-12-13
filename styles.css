@@ -980,3 +980,27 @@ a.book-flat:hover{ transform:translateX(-18px) rotate(-1.5deg) translateY(-6px);
 .pin:has(.charm[viewBox="0 0 30 64"]) .charm{ width:32px; top:-50px; }
 .pin .charm-heart{ width:84px; top:-48px; }
 .pin .charm-kf{ width:56px; top:-34px; }
+/* Real corkboard look */
+.pinboard{
+  position:relative; border-radius:6px;
+  background-color:#C9965F;
+  background-image:
+    url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='220' height='220'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='3' seed='7'/><feColorMatrix values='0 0 0 0 .35  0 0 0 0 .2  0 0 0 0 .08  0 0 0 .8 0'/></filter><rect width='100%' height='100%' filter='url(%23n)'/></svg>"),
+    url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='300' height='300'><filter id='m'><feTurbulence type='fractalNoise' baseFrequency='.035' numOctaves='2' seed='3'/><feColorMatrix values='0 0 0 0 .95  0 0 0 0 .78  0 0 0 0 .55  0 0 0 .35 0'/></filter><rect width='100%' height='100%' filter='url(%23m)'/></svg>"),
+    radial-gradient(ellipse at 50% 40%, rgba(255,230,190,.25), rgba(0,0,0,.12) 80%);
+  border:16px solid #6B4423;
+  border-image:linear-gradient(135deg,#8A5A2E 0%,#5C3A1C 30%,#7A4E27 55%,#4E3016 80%,#7A4E27 100%) 1;
+  box-shadow: inset 0 0 0 2px rgba(0,0,0,.25), inset 0 8px 18px rgba(0,0,0,.35), 0 18px 40px rgba(17,17,17,.25);
+}
+.pin{ background:#FDFBF6; background-image:linear-gradient(180deg,#fff 0%,#F7F3EA 100%);
+  box-shadow: 0 1px 1px rgba(0,0,0,.15), 0 6px 10px rgba(0,0,0,.18), 0 18px 28px -8px rgba(40,20,0,.45); }
+.pin::after{ /* lifted corner shadow */ }
+.pin-pic{ box-shadow: inset 0 0 0 1px rgba(0,0,0,.08); }
+/* 3D pushpins (the round ones) */
+.pinboard .pin:not(.has-charm):nth-child(4n+1)::before{
+  width:24px; height:24px; margin-left:-12px; top:-8px;
+  background: radial-gradient(circle at 35% 30%, rgba(255,255,255,.85) 0 3px, transparent 4px), radial-gradient(circle at 50% 50%, var(--c) 0 60%, rgba(0,0,0,.35) 100%);
+  box-shadow: 3px 6px 6px rgba(0,0,0,.4);
+}
+/* tape looks like translucent washi */
+.pinboard .pin:not(.has-charm):nth-child(4n+2)::before{ opacity:.6; background-image:repeating-linear-gradient(90deg, rgba(255,255,255,.18) 0 6px, transparent 6px 12px); background-color:var(--c); clip-path:polygon(2% 0,98% 4%,100% 50%,97% 100%,3% 96%,0 50%); }
