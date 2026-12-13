@@ -1006,3 +1006,4 @@ a.book-flat:hover{ transform:translateX(-18px) rotate(-1.5deg) translateY(-6px);
 .pinboard .pin:not(.has-charm):nth-child(4n+2)::before{ opacity:.6; background-image:repeating-linear-gradient(90deg, rgba(255,255,255,.18) 0 6px, transparent 6px 12px); background-color:var(--c); clip-path:polygon(2% 0,98% 4%,100% 50%,97% 100%,3% 96%,0 50%); }
 .pin .charm-olive{ width:52px; top:-38px; }
 .pin .charm-olive{ width:66px; top:-46px; }
+.card-logo{ display:block; height:40px; width:auto; max-width:100%; margin:0 0 22px; object-fit:contain; object-position:left center; }
