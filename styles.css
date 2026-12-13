@@ -1007,3 +1007,16 @@ a.book-flat:hover{ transform:translateX(-18px) rotate(-1.5deg) translateY(-6px);
 .pin .charm-olive{ width:52px; top:-38px; }
 .pin .charm-olive{ width:66px; top:-46px; }
 .code-bit{ font-family: ui-monospace, "SF Mono", Menlo, Consolas, monospace; font-weight:700; color:#FF2E88; letter-spacing:-0.04em; }
+/* 3D emoji pins (Microsoft Fluent Emoji, MIT) */
+.pin .charm.charm-3d{ width:64px; height:auto; top:-34px; filter:drop-shadow(0 6px 5px rgba(0,0,0,.35)); }
+.pin .charm-3d.charm-heart{ width:72px; top:-38px; }
+.pin .charm-3d.charm-frog{ width:70px; top:-40px; }
+.pin .charm-3d.charm-wave{ width:62px; top:-36px; }
+.pin .charm-3d.charm-lipstick{ width:60px; top:-38px; transform:translateX(-50%) rotate(-14deg); }
+.pinboard .pin:not(.has-charm)::before{ width:54px; height:54px; margin-left:-27px; left:50%; right:auto; top:-30px; border:0; border-radius:0; opacity:1; background:url("./assets/web/pins/pushpin.png") center/contain no-repeat; box-shadow:none; filter:drop-shadow(0 5px 4px rgba(0,0,0,.35)); -webkit-mask:none; mask:none; transform:none; }
+.pinboard .pin:not(.has-charm):nth-child(4n+2)::before{ background-image:url("./assets/web/pins/round-pushpin.png"); transform:rotate(12deg); }
+.pinboard .pin:not(.has-charm):nth-child(4n+3)::before{ width:44px; height:64px; margin-left:0; left:auto; right:26px; top:-30px; background-image:url("./assets/web/pins/paperclip.png"); transform:rotate(8deg); }
+.pinboard .pin:not(.has-charm):nth-child(4n+3)::after{ display:none; }
+.pinboard .pin:not(.has-charm):nth-child(4n+4)::before{ width:72px; height:60px; margin-left:-36px; top:-34px; background-image:url("./assets/web/pins/ribbon.png"); }
+.pinboard .pin:not(.has-charm):nth-child(4n+1)::before{ width:54px; height:54px; margin-left:-27px; top:-30px; background:url("./assets/web/pins/pushpin.png") center/contain no-repeat; box-shadow:none; }
+.pinboard .pin:not(.has-charm):nth-child(4n+2)::before{ width:54px; height:54px; margin-left:-27px; top:-30px; opacity:1; clip-path:none; background:url("./assets/web/pins/round-pushpin.png") center/contain no-repeat; transform:rotate(12deg); }
