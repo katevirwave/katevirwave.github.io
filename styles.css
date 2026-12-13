@@ -1020,3 +1020,5 @@ a.book-flat:hover{ transform:translateX(-18px) rotate(-1.5deg) translateY(-6px);
 .pinboard .pin:not(.has-charm):nth-child(4n+4)::before{ width:72px; height:60px; margin-left:-36px; top:-34px; background-image:url("./assets/web/pins/ribbon.png"); }
 .pinboard .pin:not(.has-charm):nth-child(4n+1)::before{ width:54px; height:54px; margin-left:-27px; top:-30px; background:url("./assets/web/pins/pushpin.png") center/contain no-repeat; box-shadow:none; }
 .pinboard .pin:not(.has-charm):nth-child(4n+2)::before{ width:54px; height:54px; margin-left:-27px; top:-30px; opacity:1; clip-path:none; background:url("./assets/web/pins/round-pushpin.png") center/contain no-repeat; transform:rotate(12deg); }
+.pin .charm-3d.charm-bigben{ width:40px; top:-70px; transform:translateX(-50%) rotate(-5deg); }
+.pin .charm-3d.charm-teddy{ width:64px; top:-38px; }
